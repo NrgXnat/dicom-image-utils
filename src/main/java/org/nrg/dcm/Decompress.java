@@ -68,6 +68,23 @@ public class Decompress {
     public static TransferSyntax destinationSyntax = TransferSyntax.valueOf(UID.ImplicitVRLittleEndian);
     private static final Logger logger = LoggerFactory.getLogger(Decompress.class);
 
+    /**
+     * Are the underlying image i/o libraries available?
+     * @return true if library support is available
+     */
+    public static boolean isSupported() {
+        try {
+            new DicomImageReaderSpi().createReaderInstance();
+            return true;
+        } catch (IOException e) {
+            logger.info("Unable to load reader instance for decompressing DICOM images", e);
+            return false;
+        } catch (NoClassDefFoundError e) {
+            logger.info("No library support for decompressing DICOM images", e);
+            return false;
+        }
+    }
+    
     //--------------------------
     // Utility Functions
     //--------------------------

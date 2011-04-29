@@ -4,11 +4,18 @@
 
   <groupId>org.nrg</groupId>
   <artifactId>DicomImageUtils</artifactId>
-  <version>1.0.1</version>
+  <version>1.0.2</version>
   <packaging>jar</packaging>
 
   <name>DicomImageUtils</name>
   <url>http://nrg.wustl.edu</url>
+  <scm>
+  	<url>http://hg.xnat.org/dicomimageutils</url>
+  </scm>
+  <organization>
+  	<name>Washington University Neuroinformatics Research Group</name>
+  	<url>http://nrg.wustl.edu</url>
+  </organization>
   <repositories>
     <repository>
         <id>dcm4che</id>
