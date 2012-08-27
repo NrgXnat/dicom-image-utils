@@ -75,12 +75,15 @@ public class Decompress {
     public static boolean isSupported() {
         try {
             new DicomImageReaderSpi().createReaderInstance();
+        	logger.debug("Library support for decompressing DICOM images is available.");
             return true;
         } catch (IOException e) {
-            logger.info("Unable to load reader instance for decompressing DICOM images", e);
+            logger.info("Unable to load reader instance for decompressing DICOM images");
+            logger.debug("", e);
             return false;
         } catch (NoClassDefFoundError e) {
-            logger.info("No library support for decompressing DICOM images", e);
+            logger.info("No library support for decompressing DICOM images.");
+            logger.debug("", e);
             return false;
         }
     }

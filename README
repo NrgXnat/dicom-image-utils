@@ -1,0 +1,3 @@
+Could not get Maven to build this project w/ 1.7 JDK.
+It builds fine in 1.6 JDK.
+Don't have time to investigate right now...
