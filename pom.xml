@@ -9,55 +9,43 @@
     </parent>
 
     <artifactId>DicomImageUtils</artifactId>
-    <packaging>jar</packaging>
-
-    <name>DicomImageUtils</name>
+        <name>DICOM Image Utilities</name>
     <url>http://nrg.wustl.edu</url>
 
-    <scm>
+<scm>
         <url>http://hg.xnat.org/dicomimageutils</url>
     </scm>
 
-    <organization>
+<organization>
         <name>Washington University Neuroinformatics Research Group</name>
         <url>http://nrg.wustl.edu</url>
     </organization>
 
     <repositories>
         <repository>
-            <id>org.apache.maven.repo</id>
-            <name>Maven Central</name>
-            <url>http://repo.maven.apache.org/maven2</url>
+            <id>org.nrg.maven.artifacts.snapshot</id>
+            <name>XNAT Snapshot Maven Repo</name>
+            <url>http://maven.xnat.org/libs-snapshot</url>
         </repository>
         <repository>
             <id>org.nrg.maven.artifacts.release</id>
             <name>XNAT Release Maven Repo</name>
             <url>http://maven.xnat.org/libs-release</url>
         </repository>
-        <repository>
-            <id>org.nrg.maven.artifacts.snapshot</id>
-            <name>XNAT Snapshot Maven Repo</name>
-            <url>http://maven.xnat.org/libs-snapshot</url>
-        </repository>
-    </repositories>
-
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
+        </repositories>
 
     <dependencies>
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
-            <scope>test</scope>
+            </dependency>
+        <dependency>
+            <groupId>dcm4che</groupId>
+            <artifactId>dcm4che-core</artifactId>
         </dependency>
         <dependency>
             <groupId>dcm4che</groupId>
             <artifactId>dcm4che-image</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-core</artifactId>
         </dependency>
         <dependency>
             <groupId>dcm4che</groupId>
