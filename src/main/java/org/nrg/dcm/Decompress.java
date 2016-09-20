@@ -39,8 +39,8 @@ import java.io.*;
  *    1.2.840.10008.1.2.4.90	
  *    1.2.840.10008.1.2.4.91	
  *    1.2.840.10008.1.2.4.100	
- * @author Aditya Siram <aditya.siram@gmail.com>
- * @author Kevin A. Archie <karchie@wustl.edu>
+ * @author Aditya Siram &lt;aditya.siram@gmail.com&gt;
+ * @author Kevin A. Archie &lt;karchie@wustl.edu&gt;
  *
  */
 @SuppressWarnings("unused")
@@ -100,7 +100,7 @@ public class Decompress {
      * Reads the DICOM object from the input stream. The stream mark is advanced.
      * @param dicomInput    The DICOM input to be read.
      * @return The copy of the incoming DICOM object.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static DicomObject dicomInputStream2DicomObject(final DicomInputStream dicomInput) throws IOException {
         final DicomObject incoming = dicomInput.readDicomObject();
@@ -114,7 +114,7 @@ public class Decompress {
      * Reads a set of bytes back in to a DicomObject
      * @param input    The bytes to convert to DICOM.
      * @return The created DICOM object.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static DicomObject bytes2DicomObject (final byte[] input) throws IOException {
         boolean successful = false;
@@ -138,7 +138,7 @@ public class Decompress {
      * @param outputStream OutputStream destination
      * @param dicomObject DicomObject to be written
      * @param tsuid Transfer Syntax UID; if null, will be taken from 
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static void writeDicomObjectTo(final OutputStream outputStream, final DicomObject dicomObject, final String tsuid) throws IOException {
         try (final DicomOutputStream dicomOutputStream = new DicomOutputStream(outputStream)) {
@@ -170,7 +170,7 @@ public class Decompress {
      * @param in     The DicomObject to be converted
      * @param tsuid  Transfer syntax UID.
      * @return The DICOM object as a byte array.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     private static ByteArrayOutputStream dicomObject2ByteStream (DicomObject in, String tsuid) throws IOException {
         final ByteArrayOutputStream bos = new ByteArrayOutputStream();
@@ -181,8 +181,9 @@ public class Decompress {
     /**
      * Converts a DicomObject into an array of bytes
      * @param in The DICOM object to convert.
+     * @param tsuid The transfer syntax UID for byte conversion.
      * @return The DICOM object as a byte array.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static byte[] dicomObject2Bytes(final DicomObject in, final String tsuid)
     throws IOException {
@@ -191,8 +192,9 @@ public class Decompress {
 
     /**
      * Converts a DicomObject into an array of bytes
+     * @param in The DICOM object to convert.
      * @return The DICOM object as a byte array.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static byte[] dicomObject2Bytes(final DicomObject in) throws IOException {
         return dicomObject2ByteStream(in, null).toByteArray();
@@ -203,7 +205,7 @@ public class Decompress {
      * @param in             The DICOM object to convert.
      * @param destination    The destination file.
      * @return The file written out.
-     * @throws IOException
+     * @throws IOException When an error occurs during I/O operations.
      */
     public static File dicomObject2File(DicomObject in, File destination) throws IOException {
         try (final FileOutputStream fos = new FileOutputStream(destination)) {
