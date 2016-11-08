@@ -1,9 +1,0 @@
-syntax: regexp
-^target$
-^.classpath$
-^.project$
-^.settings$
-~$
-
-syntax: glob
-*.iml
