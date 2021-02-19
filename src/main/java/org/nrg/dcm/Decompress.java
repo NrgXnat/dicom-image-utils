@@ -51,7 +51,7 @@ import java.io.*;
  */
 @SuppressWarnings("unused")
 public class Decompress {
-    public static        TransferSyntax destinationSyntax = TransferSyntax.valueOf(UID.ImplicitVRLittleEndian);
+    public static        TransferSyntax destinationSyntax = TransferSyntax.valueOf(UID.ExplicitVRLittleEndian);
     private static final Logger         logger            = LoggerFactory.getLogger(Decompress.class);
 
     /**
