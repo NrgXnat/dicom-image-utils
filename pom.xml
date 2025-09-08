@@ -30,6 +30,7 @@
     </organization>
 
     <dependencies>
+        <!-- dcm4che2 dependencies -->
         <dependency>
             <groupId>dcm4che</groupId>
             <artifactId>dcm4che-core</artifactId>
@@ -49,6 +50,20 @@
         <dependency>
             <groupId>dcm4che</groupId>
             <artifactId>dcm4che-imageio-rle</artifactId>
+        </dependency>
+        
+        <!-- dcm4che3 dependencies -->
+        <dependency>
+            <groupId>org.dcm4che</groupId>
+            <artifactId>dcm4che-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.dcm4che</groupId>
+            <artifactId>dcm4che-image</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.dcm4che</groupId>
+            <artifactId>dcm4che-imageio</artifactId>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
