@@ -32,6 +32,10 @@
     <dependencies>
         <!-- dcm4che2 dependencies -->
         <dependency>
+            <groupId>org.nrg.dicom</groupId>
+            <artifactId>mizer</artifactId>
+        </dependency>
+        <dependency>
             <groupId>dcm4che</groupId>
             <artifactId>dcm4che-core</artifactId>
         </dependency>
