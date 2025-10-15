@@ -13,7 +13,7 @@
     <parent>
         <groupId>org.nrg</groupId>
         <artifactId>parent</artifactId>
-        <version>1.9.3-SNAPSHOT</version>
+        <version>1.10.0-RC-SNAPSHOT</version>
     </parent>
 
     <artifactId>DicomImageUtils</artifactId>
@@ -28,6 +28,9 @@
         <name>Washington University Neuroinformatics Research Group</name>
         <url>https://nrg.wustl.edu</url>
     </organization>
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+    </properties>
 
     <dependencies>
         <!-- dcm4che2 dependencies -->
@@ -35,27 +38,6 @@
             <groupId>org.nrg.dicom</groupId>
             <artifactId>mizer</artifactId>
         </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-core</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-image</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-net</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-imageio</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dcm4che</groupId>
-            <artifactId>dcm4che-imageio-rle</artifactId>
-        </dependency>
-        
         <!-- dcm4che3 dependencies -->
         <dependency>
             <groupId>org.dcm4che</groupId>
