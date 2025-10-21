@@ -87,12 +87,6 @@ public class Decompress {
     // Conversion functions
     //--------------------------
 
-    // dcm4che3 - PDVInputStream replaced with DicomInputStream
-    // public static byte[] pdv2Bytes(PDVInputStream in, String tsuid) throws IOException {
-    //     DicomObject ds = in.readDataset();
-    //     return dicomObject2ByteStream(ds, tsuid).toByteArray();
-    // }
-
     public static byte[] file2Bytes(final File file) throws IOException, MizerException {
         try (FileInputStream fileInput = new FileInputStream(file)) {
             DicomObjectI dicomObject = DicomObjectFactory.newInstance(fileInput);
@@ -238,11 +232,6 @@ public class Decompress {
     public static DicomObjectI decompress_image(File src) throws IOException, MizerException {
         return DicomObjectFactory.newInstance(src);
     }
-
-    // dcm4che3 - PDVInputStream not directly supported, use DicomInputStream
-    // public static DicomObjectI decompress_image(PDVInputStream in, String tsuid) throws IOException, MizerException {
-    //     return decompress_image(new ByteArrayInputStream(pdv2Bytes(in, tsuid)), tsuid);
-    // }
 
     public static DicomObjectI decompress_image(byte[] in) throws IOException, MizerException {
         DicomObjectI dicomObject = bytes2DicomObject(in);
