@@ -13,7 +13,7 @@
     <parent>
         <groupId>org.nrg</groupId>
         <artifactId>parent</artifactId>
-        <version>1.9.2</version>
+        <version>1.9.3-RC-SNAPSHOT</version>
     </parent>
 
     <artifactId>DicomImageUtils</artifactId>
